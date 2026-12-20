@@ -59,10 +59,6 @@ SQL_Project_2/
 └── README.md
 ```
 
-## Project Instructions
+## Author 
+Mahi Patel
 
-- Complete all assigned tasks to the best of your ability.
-- Make suitable assumptions where necessary and document them in the project documentation or README.md file.
-- Create a GitHub repository and upload the project files, source code, and documentation.
-- Ensure that all submitted code and content are original. Do not copy from classmates or other sources.
-- Submit the GitHub repository link as instructed and check that the repository is properly organized.
